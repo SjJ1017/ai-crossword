@@ -1,0 +1,23 @@
+# node / next
+web/node_modules/
+web/.next/
+web/out/
+web/tsconfig.tsbuildinfo
+# note: web/public/dataset.json is a generated artifact but committed as a
+# build-time fallback; it is refreshed by `sync-data` on every dev/build.
+
+# python
+__pycache__/
+*.pyc
+# large downloaded bib / api caches
+data-pipeline/cache/
+
+# os
+.DS_Store
+
+# local planning / agent notes
+.claude/
+agent_guideline.md
+feasibility.md
+plan.md
+project_plan.md

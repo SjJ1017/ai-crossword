@@ -1,0 +1,793 @@
+{
+  "_meta": {
+    "description": "Hand-curated AI-themed crossword entries. No scraping required. Answers are uppercased, no spaces. Clues must NOT contain the answer or its expansion. Facts as of 2026-01; verify long-lived only. See project_plan.md Phase 0.",
+    "themes": [
+      "models",
+      "architectures",
+      "companies",
+      "conferences",
+      "benchmarks"
+    ],
+    "clue_rule": "one sentence, educational, must not reveal the answer",
+    "count": 85
+  },
+  "entries": [
+    {
+      "id": "cur:model:gpt",
+      "theme": "models",
+      "answer": "GPT",
+      "display": "GPT",
+      "clue": "OpenAI's series of generative pretrained transformer models that power its famous chatbot.",
+      "url": "https://en.wikipedia.org/wiki/Generative_pre-trained_transformer"
+    },
+    {
+      "id": "cur:model:bert",
+      "theme": "models",
+      "answer": "BERT",
+      "display": "BERT",
+      "clue": "Google's 2018 bidirectional encoder that popularized masked-language pretraining.",
+      "url": "https://en.wikipedia.org/wiki/BERT_(language_model)"
+    },
+    {
+      "id": "cur:model:llama",
+      "theme": "models",
+      "answer": "LLAMA",
+      "display": "Llama",
+      "clue": "Meta's open-weight large language model family, named after a South American camelid.",
+      "url": "https://en.wikipedia.org/wiki/Llama_(language_model)"
+    },
+    {
+      "id": "cur:model:claude",
+      "theme": "models",
+      "answer": "CLAUDE",
+      "display": "Claude",
+      "clue": "Anthropic's family of AI assistants, sharing a first name with a famous Impressionist painter.",
+      "url": "https://en.wikipedia.org/wiki/Claude_(language_model)"
+    },
+    {
+      "id": "cur:model:gemini",
+      "theme": "models",
+      "answer": "GEMINI",
+      "display": "Gemini",
+      "clue": "Google DeepMind's multimodal model family that replaced Bard, named after a zodiac sign.",
+      "url": "https://en.wikipedia.org/wiki/Gemini_(language_model)"
+    },
+    {
+      "id": "cur:model:mistral",
+      "theme": "models",
+      "answer": "MISTRAL",
+      "display": "Mistral",
+      "clue": "A French lab's open 7B model that punched far above its weight; also a cold northern wind.",
+      "url": "https://mistral.ai"
+    },
+    {
+      "id": "cur:model:mixtral",
+      "theme": "models",
+      "answer": "MIXTRAL",
+      "display": "Mixtral",
+      "clue": "A sparse mixture-of-experts model from the same French lab that made 7B famous.",
+      "url": "https://mistral.ai/news/mixtral-of-experts/"
+    },
+    {
+      "id": "cur:model:gemma",
+      "theme": "models",
+      "answer": "GEMMA",
+      "display": "Gemma",
+      "clue": "Google's family of small open models distilled from its flagship multimodal research.",
+      "url": "https://ai.google.dev/gemma"
+    },
+    {
+      "id": "cur:model:qwen",
+      "theme": "models",
+      "answer": "QWEN",
+      "display": "Qwen",
+      "clue": "Alibaba's widely used open large language model series.",
+      "url": "https://github.com/QwenLM/Qwen"
+    },
+    {
+      "id": "cur:model:deepseek",
+      "theme": "models",
+      "answer": "DEEPSEEK",
+      "display": "DeepSeek",
+      "clue": "A Chinese lab celebrated for efficient open reasoning models.",
+      "url": "https://www.deepseek.com"
+    },
+    {
+      "id": "cur:model:palm",
+      "theme": "models",
+      "answer": "PALM",
+      "display": "PaLM",
+      "clue": "Google's 540B-parameter Pathways Language Model, also a part of your hand.",
+      "url": "https://en.wikipedia.org/wiki/PaLM"
+    },
+    {
+      "id": "cur:model:whisper",
+      "theme": "models",
+      "answer": "WHISPER",
+      "display": "Whisper",
+      "clue": "OpenAI's robust speech-recognition model; also what you do to be quiet.",
+      "url": "https://en.wikipedia.org/wiki/Whisper_(speech_recognition_system)"
+    },
+    {
+      "id": "cur:model:dalle",
+      "theme": "models",
+      "answer": "DALLE",
+      "display": "DALL-E",
+      "clue": "OpenAI's text-to-image model, a portmanteau of a surrealist painter and a Pixar robot.",
+      "url": "https://en.wikipedia.org/wiki/DALL-E"
+    },
+    {
+      "id": "cur:model:sora",
+      "theme": "models",
+      "answer": "SORA",
+      "display": "Sora",
+      "clue": "OpenAI's text-to-video model; the word means 'sky' in Japanese.",
+      "url": "https://en.wikipedia.org/wiki/Sora_(text-to-video_model)"
+    },
+    {
+      "id": "cur:model:grok",
+      "theme": "models",
+      "answer": "GROK",
+      "display": "Grok",
+      "clue": "xAI's chatbot, named after a verb from a Heinlein science-fiction novel.",
+      "url": "https://en.wikipedia.org/wiki/Grok_(chatbot)"
+    },
+    {
+      "id": "cur:model:phi",
+      "theme": "models",
+      "answer": "PHI",
+      "display": "Phi",
+      "clue": "Microsoft's family of surprisingly capable small language models, named after a Greek letter.",
+      "url": "https://azure.microsoft.com/en-us/products/phi"
+    },
+    {
+      "id": "cur:model:falcon",
+      "theme": "models",
+      "answer": "FALCON",
+      "display": "Falcon",
+      "clue": "An open model from a UAE institute, sharing its name with a bird of prey.",
+      "url": "https://falconllm.tii.ae"
+    },
+    {
+      "id": "cur:model:midjourney",
+      "theme": "models",
+      "answer": "MIDJOURNEY",
+      "display": "Midjourney",
+      "clue": "A Discord-based text-to-image service famous for its painterly aesthetics.",
+      "url": "https://en.wikipedia.org/wiki/Midjourney"
+    },
+    {
+      "id": "cur:model:flux",
+      "theme": "models",
+      "answer": "FLUX",
+      "display": "FLUX",
+      "clue": "Black Forest Labs' high-quality open image-generation model.",
+      "url": "https://blackforestlabs.ai"
+    },
+    {
+      "id": "cur:model:kimi",
+      "theme": "models",
+      "answer": "KIMI",
+      "display": "Kimi",
+      "clue": "Moonshot AI's assistant known for very long context windows.",
+      "url": "https://kimi.moonshot.cn"
+    },
+    {
+      "id": "cur:arch:transformer",
+      "theme": "architectures",
+      "answer": "TRANSFORMER",
+      "display": "Transformer",
+      "clue": "The 2017 'Attention Is All You Need' architecture underpinning nearly every modern LLM.",
+      "url": "https://en.wikipedia.org/wiki/Transformer_(deep_learning_architecture)"
+    },
+    {
+      "id": "cur:arch:rnn",
+      "theme": "architectures",
+      "answer": "RNN",
+      "display": "RNN",
+      "clue": "A recurrent network that processes a sequence one step at a time, feeding state forward.",
+      "url": "https://en.wikipedia.org/wiki/Recurrent_neural_network"
+    },
+    {
+      "id": "cur:arch:lstm",
+      "theme": "architectures",
+      "answer": "LSTM",
+      "display": "LSTM",
+      "clue": "A gated recurrent cell with a memory line, designed to fight vanishing gradients.",
+      "url": "https://en.wikipedia.org/wiki/Long_short-term_memory"
+    },
+    {
+      "id": "cur:arch:gru",
+      "theme": "architectures",
+      "answer": "GRU",
+      "display": "GRU",
+      "clue": "A simpler gated recurrent unit with fewer parameters than its long-memory cousin.",
+      "url": "https://en.wikipedia.org/wiki/Gated_recurrent_unit"
+    },
+    {
+      "id": "cur:arch:mlp",
+      "theme": "architectures",
+      "answer": "MLP",
+      "display": "MLP",
+      "clue": "The classic fully-connected feedforward network of stacked dense layers.",
+      "url": "https://en.wikipedia.org/wiki/Multilayer_perceptron"
+    },
+    {
+      "id": "cur:arch:cnn",
+      "theme": "architectures",
+      "answer": "CNN",
+      "display": "CNN",
+      "clue": "A convolution-based network that dominated computer vision before transformers arrived.",
+      "url": "https://en.wikipedia.org/wiki/Convolutional_neural_network"
+    },
+    {
+      "id": "cur:arch:gan",
+      "theme": "architectures",
+      "answer": "GAN",
+      "display": "GAN",
+      "clue": "A generator and a discriminator locked in an adversarial training game.",
+      "url": "https://en.wikipedia.org/wiki/Generative_adversarial_network"
+    },
+    {
+      "id": "cur:arch:vae",
+      "theme": "architectures",
+      "answer": "VAE",
+      "display": "VAE",
+      "clue": "A probabilistic autoencoder that learns a latent distribution you can sample from.",
+      "url": "https://en.wikipedia.org/wiki/Variational_autoencoder"
+    },
+    {
+      "id": "cur:arch:llm",
+      "theme": "architectures",
+      "answer": "LLM",
+      "display": "LLM",
+      "clue": "The umbrella acronym for very large text-generating models.",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+    },
+    {
+      "id": "cur:arch:moe",
+      "theme": "architectures",
+      "answer": "MOE",
+      "display": "MoE",
+      "clue": "An architecture that routes each token to only a subset of expert subnetworks.",
+      "url": "https://en.wikipedia.org/wiki/Mixture_of_experts"
+    },
+    {
+      "id": "cur:arch:rag",
+      "theme": "architectures",
+      "answer": "RAG",
+      "display": "RAG",
+      "clue": "A technique that grounds generation in freshly retrieved documents.",
+      "url": "https://en.wikipedia.org/wiki/Retrieval-augmented_generation"
+    },
+    {
+      "id": "cur:arch:mamba",
+      "theme": "architectures",
+      "answer": "MAMBA",
+      "display": "Mamba",
+      "clue": "A 2023 selective state-space sequence model pitched as a transformer alternative; also a snake.",
+      "url": "https://en.wikipedia.org/wiki/Mamba_(deep_learning_architecture)"
+    },
+    {
+      "id": "cur:arch:resnet",
+      "theme": "architectures",
+      "answer": "RESNET",
+      "display": "ResNet",
+      "clue": "The 2015 vision network whose skip connections let hundreds of layers train.",
+      "url": "https://en.wikipedia.org/wiki/Residual_neural_network"
+    },
+    {
+      "id": "cur:arch:unet",
+      "theme": "architectures",
+      "answer": "UNET",
+      "display": "U-Net",
+      "clue": "An encoder-decoder with skip connections, popular in segmentation and diffusion samplers.",
+      "url": "https://en.wikipedia.org/wiki/U-Net"
+    },
+    {
+      "id": "cur:arch:vit",
+      "theme": "architectures",
+      "answer": "VIT",
+      "display": "ViT",
+      "clue": "The architecture that feeds image patches to a transformer as if they were tokens.",
+      "url": "https://en.wikipedia.org/wiki/Vision_transformer"
+    },
+    {
+      "id": "cur:arch:diffusion",
+      "theme": "architectures",
+      "answer": "DIFFUSION",
+      "display": "Diffusion",
+      "clue": "A generative process that starts from noise and gradually denoises it into data.",
+      "url": "https://en.wikipedia.org/wiki/Diffusion_model"
+    },
+    {
+      "id": "cur:arch:attention",
+      "theme": "architectures",
+      "answer": "ATTENTION",
+      "display": "Attention",
+      "clue": "The mechanism that lets a model weigh the relevance of each input token.",
+      "url": "https://en.wikipedia.org/wiki/Attention_(machine_learning)"
+    },
+    {
+      "id": "cur:arch:softmax",
+      "theme": "architectures",
+      "answer": "SOFTMAX",
+      "display": "Softmax",
+      "clue": "The function that squashes a vector of logits into a probability distribution.",
+      "url": "https://en.wikipedia.org/wiki/Softmax_function"
+    },
+    {
+      "id": "cur:arch:relu",
+      "theme": "architectures",
+      "answer": "RELU",
+      "display": "ReLU",
+      "clue": "The rectified linear activation that simply zeroes out negative inputs.",
+      "url": "https://en.wikipedia.org/wiki/Rectifier_(neural_networks)"
+    },
+    {
+      "id": "cur:arch:adam",
+      "theme": "architectures",
+      "answer": "ADAM",
+      "display": "Adam",
+      "clue": "The ubiquitous adaptive-moment optimizer, sharing a name with the first biblical man.",
+      "url": "https://en.wikipedia.org/wiki/Stochastic_gradient_descent"
+    },
+    {
+      "id": "cur:arch:dropout",
+      "theme": "architectures",
+      "answer": "DROPOUT",
+      "display": "Dropout",
+      "clue": "Regularization that randomly zeroes units during training; also leaving school early.",
+      "url": "https://en.wikipedia.org/wiki/Dropout_(neural_networks)"
+    },
+    {
+      "id": "cur:arch:backprop",
+      "theme": "architectures",
+      "answer": "BACKPROP",
+      "display": "Backprop",
+      "clue": "The reverse-mode gradient algorithm that trains almost every neural network.",
+      "url": "https://en.wikipedia.org/wiki/Backpropagation"
+    },
+    {
+      "id": "cur:arch:embedding",
+      "theme": "architectures",
+      "answer": "EMBEDDING",
+      "display": "Embedding",
+      "clue": "A dense vector that represents a token, word, or item in a learned space.",
+      "url": "https://en.wikipedia.org/wiki/Word_embedding"
+    },
+    {
+      "id": "cur:arch:token",
+      "theme": "architectures",
+      "answer": "TOKEN",
+      "display": "Token",
+      "clue": "The sub-word unit an LLM actually reads and generates.",
+      "url": "https://en.wikipedia.org/wiki/Lexical_tokenization"
+    },
+    {
+      "id": "cur:arch:perceptron",
+      "theme": "architectures",
+      "answer": "PERCEPTRON",
+      "display": "Perceptron",
+      "clue": "Rosenblatt's 1958 linear classifier, the ancestor of the artificial neuron.",
+      "url": "https://en.wikipedia.org/wiki/Perceptron"
+    },
+    {
+      "id": "cur:arch:ssm",
+      "theme": "architectures",
+      "answer": "SSM",
+      "display": "SSM",
+      "clue": "A state-space model family that scales linearly with sequence length.",
+      "url": "https://en.wikipedia.org/wiki/State-space_representation"
+    },
+    {
+      "id": "cur:co:openai",
+      "theme": "companies",
+      "answer": "OPENAI",
+      "display": "OpenAI",
+      "clue": "The San Francisco lab that released ChatGPT in late 2022.",
+      "url": "https://en.wikipedia.org/wiki/OpenAI"
+    },
+    {
+      "id": "cur:co:anthropic",
+      "theme": "companies",
+      "answer": "ANTHROPIC",
+      "display": "Anthropic",
+      "clue": "The AI-safety company founded by ex-OpenAI researchers that makes Claude.",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+    },
+    {
+      "id": "cur:co:deepmind",
+      "theme": "companies",
+      "answer": "DEEPMIND",
+      "display": "DeepMind",
+      "clue": "The London lab behind AlphaGo and AlphaFold, now part of Google.",
+      "url": "https://en.wikipedia.org/wiki/Google_DeepMind"
+    },
+    {
+      "id": "cur:co:huggingface",
+      "theme": "companies",
+      "answer": "HUGGINGFACE",
+      "display": "Hugging Face",
+      "clue": "The company whose Hub hosts hundreds of thousands of open models and datasets.",
+      "url": "https://en.wikipedia.org/wiki/Hugging_Face"
+    },
+    {
+      "id": "cur:co:cohere",
+      "theme": "companies",
+      "answer": "COHERE",
+      "display": "Cohere",
+      "clue": "A Toronto startup focused on enterprise language models and embeddings.",
+      "url": "https://en.wikipedia.org/wiki/Cohere"
+    },
+    {
+      "id": "cur:co:nvidia",
+      "theme": "companies",
+      "answer": "NVIDIA",
+      "display": "NVIDIA",
+      "clue": "The GPU maker whose chips train and serve most of today's large models.",
+      "url": "https://en.wikipedia.org/wiki/Nvidia"
+    },
+    {
+      "id": "cur:co:meta",
+      "theme": "companies",
+      "answer": "META",
+      "display": "Meta",
+      "clue": "The social-media giant that open-sourced Llama and created PyTorch.",
+      "url": "https://en.wikipedia.org/wiki/Meta_AI"
+    },
+    {
+      "id": "cur:co:google",
+      "theme": "companies",
+      "answer": "GOOGLE",
+      "display": "Google",
+      "clue": "The company behind Gemini, TensorFlow, and the original Transformer paper.",
+      "url": "https://en.wikipedia.org/wiki/Google"
+    },
+    {
+      "id": "cur:co:microsoft",
+      "theme": "companies",
+      "answer": "MICROSOFT",
+      "display": "Microsoft",
+      "clue": "OpenAI's largest backer and the maker of Copilot.",
+      "url": "https://en.wikipedia.org/wiki/Microsoft"
+    },
+    {
+      "id": "cur:co:stability",
+      "theme": "companies",
+      "answer": "STABILITY",
+      "display": "Stability AI",
+      "clue": "The company behind the open Stable Diffusion image models.",
+      "url": "https://en.wikipedia.org/wiki/Stability_AI"
+    },
+    {
+      "id": "cur:co:xai",
+      "theme": "companies",
+      "answer": "XAI",
+      "display": "xAI",
+      "clue": "Elon Musk's AI company that builds the Grok chatbot.",
+      "url": "https://en.wikipedia.org/wiki/XAI_(company)"
+    },
+    {
+      "id": "cur:co:databricks",
+      "theme": "companies",
+      "answer": "DATABRICKS",
+      "display": "Databricks",
+      "clue": "The lakehouse company that released the open DBRX model.",
+      "url": "https://en.wikipedia.org/wiki/Databricks"
+    },
+    {
+      "id": "cur:co:scale",
+      "theme": "companies",
+      "answer": "SCALE",
+      "display": "Scale AI",
+      "clue": "A company best known for high-volume data labeling and model evaluation.",
+      "url": "https://scale.com"
+    },
+    {
+      "id": "cur:co:baidu",
+      "theme": "companies",
+      "answer": "BAIDU",
+      "display": "Baidu",
+      "clue": "The Chinese search giant behind the Ernie models.",
+      "url": "https://en.wikipedia.org/wiki/Baidu"
+    },
+    {
+      "id": "cur:co:alibaba",
+      "theme": "companies",
+      "answer": "ALIBABA",
+      "display": "Alibaba",
+      "clue": "The Chinese tech conglomerate whose cloud arm builds the Qwen models.",
+      "url": "https://en.wikipedia.org/wiki/Alibaba_Group"
+    },
+    {
+      "id": "cur:co:tesla",
+      "theme": "companies",
+      "answer": "TESLA",
+      "display": "Tesla",
+      "clue": "An automaker pursuing self-driving with a vision-first neural approach.",
+      "url": "https://en.wikipedia.org/wiki/Tesla,_Inc."
+    },
+    {
+      "id": "cur:co:moonshot",
+      "theme": "companies",
+      "answer": "MOONSHOT",
+      "display": "Moonshot AI",
+      "clue": "The Chinese startup behind the long-context Kimi assistant.",
+      "url": "https://en.wikipedia.org/wiki/Moonshot_AI"
+    },
+    {
+      "id": "cur:conf:neurips",
+      "theme": "conferences",
+      "answer": "NEURIPS",
+      "display": "NeurIPS",
+      "clue": "The premier December machine-learning conference, formerly abbreviated NIPS.",
+      "url": "https://neurips.cc"
+    },
+    {
+      "id": "cur:conf:iclr",
+      "theme": "conferences",
+      "answer": "ICLR",
+      "display": "ICLR",
+      "clue": "The representation-learning conference famous for reviewing papers on OpenReview.",
+      "url": "https://iclr.cc"
+    },
+    {
+      "id": "cur:conf:icml",
+      "theme": "conferences",
+      "answer": "ICML",
+      "display": "ICML",
+      "clue": "One of the two biggest general ML conferences, with proceedings published in PMLR.",
+      "url": "https://icml.cc"
+    },
+    {
+      "id": "cur:conf:cvpr",
+      "theme": "conferences",
+      "answer": "CVPR",
+      "display": "CVPR",
+      "clue": "The flagship computer-vision conference held every summer.",
+      "url": "https://en.wikipedia.org/wiki/Conference_on_Computer_Vision_and_Pattern_Recognition"
+    },
+    {
+      "id": "cur:conf:iccv",
+      "theme": "conferences",
+      "answer": "ICCV",
+      "display": "ICCV",
+      "clue": "The biennial international computer-vision conference, held in odd years.",
+      "url": "https://en.wikipedia.org/wiki/International_Conference_on_Computer_Vision"
+    },
+    {
+      "id": "cur:conf:eccv",
+      "theme": "conferences",
+      "answer": "ECCV",
+      "display": "ECCV",
+      "clue": "The European computer-vision conference, held in even years.",
+      "url": "https://www.ecva.net"
+    },
+    {
+      "id": "cur:conf:acl",
+      "theme": "conferences",
+      "answer": "ACL",
+      "display": "ACL",
+      "clue": "The top natural-language-processing conference, run by its namesake association.",
+      "url": "https://www.aclweb.org"
+    },
+    {
+      "id": "cur:conf:emnlp",
+      "theme": "conferences",
+      "answer": "EMNLP",
+      "display": "EMNLP",
+      "clue": "The empirical-methods conference in natural language processing.",
+      "url": "https://aclanthology.org/venues/emnlp/"
+    },
+    {
+      "id": "cur:conf:naacl",
+      "theme": "conferences",
+      "answer": "NAACL",
+      "display": "NAACL",
+      "clue": "The North American chapter's flagship NLP conference.",
+      "url": "https://naacl.org"
+    },
+    {
+      "id": "cur:conf:aaai",
+      "theme": "conferences",
+      "answer": "AAAI",
+      "display": "AAAI",
+      "clue": "The broad artificial-intelligence conference run by its namesake US society.",
+      "url": "https://aaai.org"
+    },
+    {
+      "id": "cur:conf:ijcai",
+      "theme": "conferences",
+      "answer": "IJCAI",
+      "display": "IJCAI",
+      "clue": "The international joint conference on artificial intelligence.",
+      "url": "https://www.ijcai.org"
+    },
+    {
+      "id": "cur:conf:kdd",
+      "theme": "conferences",
+      "answer": "KDD",
+      "display": "KDD",
+      "clue": "The premier conference on knowledge discovery and data mining.",
+      "url": "https://www.kdd.org"
+    },
+    {
+      "id": "cur:conf:siggraph",
+      "theme": "conferences",
+      "answer": "SIGGRAPH",
+      "display": "SIGGRAPH",
+      "clue": "The top computer-graphics conference, famous for its animation festival.",
+      "url": "https://www.siggraph.org"
+    },
+    {
+      "id": "cur:conf:interspeech",
+      "theme": "conferences",
+      "answer": "INTERSPEECH",
+      "display": "Interspeech",
+      "clue": "The leading conference on speech processing and spoken language.",
+      "url": "https://www.isca-speech.org"
+    },
+    {
+      "id": "cur:conf:colm",
+      "theme": "conferences",
+      "answer": "COLM",
+      "display": "COLM",
+      "clue": "A conference launched in 2024 dedicated entirely to language models.",
+      "url": "https://colmweb.org"
+    },
+    {
+      "id": "cur:conf:sigir",
+      "theme": "conferences",
+      "answer": "SIGIR",
+      "display": "SIGIR",
+      "clue": "The premier conference on information retrieval and search.",
+      "url": "https://sigir.org"
+    },
+    {
+      "id": "cur:bench:imagenet",
+      "theme": "benchmarks",
+      "answer": "IMAGENET",
+      "display": "ImageNet",
+      "clue": "The 1000-class image dataset whose 2012 challenge ignited the deep-learning boom.",
+      "url": "https://en.wikipedia.org/wiki/ImageNet"
+    },
+    {
+      "id": "cur:bench:mnist",
+      "theme": "benchmarks",
+      "answer": "MNIST",
+      "display": "MNIST",
+      "clue": "The handwritten-digit dataset that serves as deep learning's 'hello world.'",
+      "url": "https://en.wikipedia.org/wiki/MNIST_database"
+    },
+    {
+      "id": "cur:bench:mmlu",
+      "theme": "benchmarks",
+      "answer": "MMLU",
+      "display": "MMLU",
+      "clue": "A broad multiple-choice benchmark spanning 57 academic subjects.",
+      "url": "https://en.wikipedia.org/wiki/MMLU"
+    },
+    {
+      "id": "cur:bench:glue",
+      "theme": "benchmarks",
+      "answer": "GLUE",
+      "display": "GLUE",
+      "clue": "An early suite of nine tasks for evaluating language understanding; also an adhesive.",
+      "url": "https://gluebenchmark.com"
+    },
+    {
+      "id": "cur:bench:squad",
+      "theme": "benchmarks",
+      "answer": "SQUAD",
+      "display": "SQuAD",
+      "clue": "A Stanford reading-comprehension question-answering benchmark; also a team of soldiers.",
+      "url": "https://rajpurkar.github.io/SQuAD-explorer/"
+    },
+    {
+      "id": "cur:bench:coco",
+      "theme": "benchmarks",
+      "answer": "COCO",
+      "display": "COCO",
+      "clue": "A common-objects detection and segmentation dataset; also a chocolate drink and a designer.",
+      "url": "https://cocodataset.org"
+    }
+  ],
+  "packs": [
+    {
+      "id": "pack:foundations",
+      "title": "Neural Foundations",
+      "description": "The building blocks: architectures, activations, optimizers.",
+      "theme_mix": [
+        "architectures"
+      ],
+      "seed": "foundations-01",
+      "entry_ids": [
+        "cur:arch:transformer",
+        "cur:arch:attention",
+        "cur:arch:relu",
+        "cur:arch:adam",
+        "cur:arch:softmax",
+        "cur:arch:mlp",
+        "cur:arch:cnn",
+        "cur:arch:rnn",
+        "cur:arch:lstm",
+        "cur:arch:token",
+        "cur:arch:embedding",
+        "cur:arch:mamba"
+      ]
+    },
+    {
+      "id": "pack:who-makes-what",
+      "title": "Who Makes What",
+      "description": "Companies and the models they ship — mix of two themes.",
+      "theme_mix": [
+        "companies",
+        "models"
+      ],
+      "seed": "whomakes-01",
+      "entry_ids": [
+        "cur:co:openai",
+        "cur:co:anthropic",
+        "cur:co:google",
+        "cur:co:meta",
+        "cur:co:nvidia",
+        "cur:model:claude",
+        "cur:model:gemini",
+        "cur:model:llama",
+        "cur:model:gpt",
+        "cur:model:mistral",
+        "cur:co:cohere",
+        "cur:model:sora"
+      ]
+    },
+    {
+      "id": "pack:conference-circuit",
+      "title": "The Conference Circuit",
+      "description": "Where the papers get presented.",
+      "theme_mix": [
+        "conferences"
+      ],
+      "seed": "confcircuit-01",
+      "entry_ids": [
+        "cur:conf:neurips",
+        "cur:conf:iclr",
+        "cur:conf:icml",
+        "cur:conf:cvpr",
+        "cur:conf:acl",
+        "cur:conf:emnlp",
+        "cur:conf:aaai",
+        "cur:conf:siggraph",
+        "cur:conf:iccv",
+        "cur:conf:colm"
+      ]
+    },
+    {
+      "id": "pack:grand-tour",
+      "title": "AI Grand Tour",
+      "description": "A mixed sampler across every theme — the flagship daily puzzle.",
+      "theme_mix": [
+        "models",
+        "architectures",
+        "companies",
+        "conferences",
+        "benchmarks"
+      ],
+      "seed": "grandtour-01",
+      "entry_ids": [
+        "cur:arch:transformer",
+        "cur:model:llama",
+        "cur:co:openai",
+        "cur:conf:neurips",
+        "cur:arch:mamba",
+        "cur:model:claude",
+        "cur:bench:imagenet",
+        "cur:arch:attention",
+        "cur:co:nvidia",
+        "cur:model:gemini",
+        "cur:arch:diffusion",
+        "cur:conf:cvpr"
+      ]
+    }
+  ]
+}
