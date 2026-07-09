@@ -7,13 +7,14 @@
       "architectures",
       "benchmarks",
       "companies",
+      "concepts",
       "conferences",
       "methods",
       "models",
       "tools"
     ],
     "clue_rule": "one sentence, educational, must not reveal the answer",
-    "count": 193
+    "count": 230
   },
   "entries": [
     {
@@ -1559,6 +1560,302 @@
       "display": "Pika",
       "clue": "A short-form AI video generation app named like a small mountain mammal.",
       "url": "https://pika.art/"
+    },
+    {
+      "id": "cur:model:fable5",
+      "theme": "models",
+      "answer": "FABLE5",
+      "display": "Claude Fable 5",
+      "clue": "Anthropic model release associated with stronger everyday task planning, multimodal reasoning, and self-checking.",
+      "url": "https://www.tomsguide.com/ai/i-tried-anthropics-new-fable-5-with-everyday-prompts-these-are-the-5-worth-stealing"
+    },
+    {
+      "id": "cur:model:lechat",
+      "theme": "models",
+      "answer": "LECHAT",
+      "display": "Le Chat",
+      "clue": "Mistral assistant product whose French name literally means the cat.",
+      "url": "https://chat.mistral.ai/"
+    },
+    {
+      "id": "cur:model:apertus",
+      "theme": "models",
+      "answer": "APERTUS",
+      "display": "Apertus",
+      "clue": "Open model associated with Swiss institutions and compliance-minded release choices.",
+      "url": "https://www.swiss-ai.org/"
+    },
+    {
+      "id": "cur:model:gemini3",
+      "theme": "models",
+      "answer": "GEMINI3",
+      "display": "Gemini 3",
+      "clue": "Google DeepMind flagship model generation after the second major family release.",
+      "url": "https://deepmind.google/technologies/gemini/"
+    },
+    {
+      "id": "cur:model:qwen3",
+      "theme": "models",
+      "answer": "QWEN3",
+      "display": "Qwen3",
+      "clue": "Alibaba model generation widely used across open and proprietary Chinese AI tooling.",
+      "url": "https://github.com/QwenLM/Qwen3"
+    },
+    {
+      "id": "cur:model:deepseekr1",
+      "theme": "models",
+      "answer": "DEEPSEEKR1",
+      "display": "DeepSeek-R1",
+      "clue": "A reasoning-focused open model release that made efficient test-time thinking a mainstream topic.",
+      "url": "https://github.com/deepseek-ai/DeepSeek-R1"
+    },
+    {
+      "id": "cur:concept:vibecoding",
+      "theme": "concepts",
+      "answer": "VIBECODING",
+      "display": "Vibe coding",
+      "clue": "Karpathy-coined practice of building software by steering an AI assistant in natural language.",
+      "url": "https://en.wikipedia.org/wiki/Vibe_coding"
+    },
+    {
+      "id": "cur:concept:prompting",
+      "theme": "concepts",
+      "answer": "PROMPTING",
+      "display": "Prompting",
+      "clue": "The craft of giving instructions, examples, constraints, and feedback to steer model behavior.",
+      "url": "https://en.wikipedia.org/wiki/Prompt_engineering"
+    },
+    {
+      "id": "cur:concept:contextengineering",
+      "theme": "concepts",
+      "answer": "CONTEXTENGINEERING",
+      "display": "Context engineering",
+      "clue": "The discipline of selecting, compressing, and arranging information a model sees before it acts.",
+      "url": "https://arxiv.org/abs/2603.05344"
+    },
+    {
+      "id": "cur:concept:computeruse",
+      "theme": "concepts",
+      "answer": "COMPUTERUSE",
+      "display": "Computer use",
+      "clue": "The capability where a model operates graphical software through screenshots, clicks, and typing.",
+      "url": "https://www.anthropic.com/news/3-5-models-and-computer-use"
+    },
+    {
+      "id": "cur:concept:browsingagent",
+      "theme": "concepts",
+      "answer": "BROWSINGAGENT",
+      "display": "Browsing agent",
+      "clue": "An assistant that navigates websites with a browser instead of only answering from text.",
+      "url": "https://arxiv.org/abs/2605.01247"
+    },
+    {
+      "id": "cur:concept:aibrowser",
+      "theme": "concepts",
+      "answer": "AIBROWSER",
+      "display": "AI browser",
+      "clue": "A web browser with built-in assistants for summarizing pages, taking actions, or filling forms.",
+      "url": "https://en.wikipedia.org/wiki/AI_browser"
+    },
+    {
+      "id": "cur:concept:agentfirst",
+      "theme": "concepts",
+      "answer": "AGENTFIRST",
+      "display": "Agent-first web",
+      "clue": "The idea that websites may need interfaces designed for autonomous assistants as first-class visitors.",
+      "url": "https://arxiv.org/abs/2606.19116"
+    },
+    {
+      "id": "cur:concept:evals",
+      "theme": "concepts",
+      "answer": "EVALS",
+      "display": "Evals",
+      "clue": "Short industry term for tests that measure model or agent behavior.",
+      "url": "https://github.com/openai/evals"
+    },
+    {
+      "id": "cur:concept:syntheticdata",
+      "theme": "concepts",
+      "answer": "SYNTHETICDATA",
+      "display": "Synthetic data",
+      "clue": "Artificially generated examples used to train, evaluate, or stress-test models.",
+      "url": "https://en.wikipedia.org/wiki/Synthetic_data"
+    },
+    {
+      "id": "cur:concept:testtimecompute",
+      "theme": "concepts",
+      "answer": "TESTTIMECOMPUTE",
+      "display": "Test-time compute",
+      "clue": "Extra inference-time work used by reasoning systems before producing an answer.",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+    },
+    {
+      "id": "cur:concept:slopsquatting",
+      "theme": "concepts",
+      "answer": "SLOPSQUATTING",
+      "display": "Slopsquatting",
+      "clue": "Security term for exploiting hallucinated package names in AI-generated code.",
+      "url": "https://www.theregister.com/2024/03/28/ai_bots_hallucinate_software_packages/"
+    },
+    {
+      "id": "cur:tool:lovable",
+      "theme": "tools",
+      "answer": "LOVABLE",
+      "display": "Lovable",
+      "clue": "A popular prompt-to-app platform used by founders and non-developers to build products quickly.",
+      "url": "https://lovable.dev/"
+    },
+    {
+      "id": "cur:tool:replit",
+      "theme": "tools",
+      "answer": "REPLIT",
+      "display": "Replit",
+      "clue": "Browser-based development platform whose agent is often mentioned in the prompt-to-app wave.",
+      "url": "https://replit.com/"
+    },
+    {
+      "id": "cur:tool:bolt",
+      "theme": "tools",
+      "answer": "BOLT",
+      "display": "Bolt.new",
+      "clue": "A web app builder from StackBlitz that turns prompts into runnable full-stack projects.",
+      "url": "https://bolt.new/"
+    },
+    {
+      "id": "cur:tool:v0",
+      "theme": "tools",
+      "answer": "V0",
+      "display": "v0",
+      "clue": "Vercel interface-generation tool for producing React and UI code from natural language.",
+      "url": "https://v0.dev/"
+    },
+    {
+      "id": "cur:tool:base44",
+      "theme": "tools",
+      "answer": "BASE44",
+      "display": "Base44",
+      "clue": "No-code AI app builder known in the prompt-to-product startup wave.",
+      "url": "https://base44.com/"
+    },
+    {
+      "id": "cur:tool:kiro",
+      "theme": "tools",
+      "answer": "KIRO",
+      "display": "Kiro",
+      "clue": "AWS agentic development environment centered on specs, tasks, and code generation.",
+      "url": "https://kiro.dev/"
+    },
+    {
+      "id": "cur:tool:jules",
+      "theme": "tools",
+      "answer": "JULES",
+      "display": "Jules",
+      "clue": "Google asynchronous coding agent for delegating software tasks.",
+      "url": "https://jules.google/"
+    },
+    {
+      "id": "cur:tool:comet",
+      "theme": "tools",
+      "answer": "COMET",
+      "display": "Comet",
+      "clue": "Perplexity browser product with an integrated assistant for web tasks.",
+      "url": "https://www.perplexity.ai/comet"
+    },
+    {
+      "id": "cur:tool:atlas",
+      "theme": "tools",
+      "answer": "ATLAS",
+      "display": "ChatGPT Atlas",
+      "clue": "OpenAI browser product whose name evokes maps and exploration.",
+      "url": "https://openai.com/"
+    },
+    {
+      "id": "cur:tool:dia",
+      "theme": "tools",
+      "answer": "DIA",
+      "display": "Dia",
+      "clue": "AI-native browser from The Browser Company, following Arc.",
+      "url": "https://www.diabrowser.com/"
+    },
+    {
+      "id": "cur:tool:notebooklm",
+      "theme": "tools",
+      "answer": "NOTEBOOKLM",
+      "display": "NotebookLM",
+      "clue": "Google research and note assistant famous for turning source material into audio-style summaries.",
+      "url": "https://notebooklm.google/"
+    },
+    {
+      "id": "cur:tool:elevenlabs",
+      "theme": "tools",
+      "answer": "ELEVENLABS",
+      "display": "ElevenLabs",
+      "clue": "Voice AI company known for high-quality speech synthesis and dubbing.",
+      "url": "https://elevenlabs.io/"
+    },
+    {
+      "id": "cur:tool:heygen",
+      "theme": "tools",
+      "answer": "HEYGEN",
+      "display": "HeyGen",
+      "clue": "AI video platform known for avatars, translation, and synthetic presenters.",
+      "url": "https://www.heygen.com/"
+    },
+    {
+      "id": "cur:tool:suno",
+      "theme": "tools",
+      "answer": "SUNO",
+      "display": "Suno",
+      "clue": "Music-generation product that turns text prompts into full songs.",
+      "url": "https://suno.com/"
+    },
+    {
+      "id": "cur:tool:udio",
+      "theme": "tools",
+      "answer": "UDIO",
+      "display": "Udio",
+      "clue": "Music-generation product often compared with Suno.",
+      "url": "https://www.udio.com/"
+    },
+    {
+      "id": "cur:tool:runwaygen",
+      "theme": "tools",
+      "answer": "GEN3",
+      "display": "Runway Gen-3",
+      "clue": "Runway video model generation associated with text-to-video and creative production.",
+      "url": "https://runwayml.com/"
+    },
+    {
+      "id": "cur:bench:terminalbench",
+      "theme": "benchmarks",
+      "answer": "TERMINALBENCH",
+      "display": "Terminal-Bench",
+      "clue": "Benchmark for agents solving tasks in a terminal environment.",
+      "url": "https://www.tbench.ai/"
+    },
+    {
+      "id": "cur:bench:frontiermath",
+      "theme": "benchmarks",
+      "answer": "FRONTIERMATH",
+      "display": "FrontierMath",
+      "clue": "A hard mathematics benchmark designed to challenge frontier reasoning systems.",
+      "url": "https://epoch.ai/frontiermath"
+    },
+    {
+      "id": "cur:bench:hle",
+      "theme": "benchmarks",
+      "answer": "HLE",
+      "display": "Humanity's Last Exam",
+      "clue": "A broad expert-level benchmark whose title sounds like a final test for civilization.",
+      "url": "https://lastexam.ai/"
+    },
+    {
+      "id": "cur:bench:gaia",
+      "theme": "benchmarks",
+      "answer": "GAIA",
+      "display": "GAIA",
+      "clue": "A benchmark for general assistants that need reasoning, tools, and web-like information seeking.",
+      "url": "https://arxiv.org/abs/2311.12983"
     }
   ],
   "packs": [
@@ -1774,6 +2071,79 @@
         "cur:bench:chatbotarena",
         "cur:bench:helm",
         "cur:bench:bigbench"
+      ]
+    },
+    {
+      "id": "pack:vibe-builders",
+      "title": "Vibe Builders",
+      "description": "Prompt-to-app tools and concepts from the AI-native builder wave.",
+      "theme_mix": [
+        "tools",
+        "concepts"
+      ],
+      "seed": "vibebuilders-01",
+      "entry_ids": [
+        "cur:concept:vibecoding",
+        "cur:tool:lovable",
+        "cur:tool:replit",
+        "cur:tool:bolt",
+        "cur:tool:v0",
+        "cur:tool:base44",
+        "cur:tool:cursor",
+        "cur:tool:windsurf",
+        "cur:tool:opencode",
+        "cur:tool:kiro",
+        "cur:concept:prompting",
+        "cur:concept:evals"
+      ]
+    },
+    {
+      "id": "pack:agentic-web",
+      "title": "Agentic Web",
+      "description": "Browsers, computer-use agents, and the web becoming an execution surface.",
+      "theme_mix": [
+        "tools",
+        "concepts",
+        "agents"
+      ],
+      "seed": "agenticweb-01",
+      "entry_ids": [
+        "cur:concept:aibrowser",
+        "cur:concept:browsingagent",
+        "cur:concept:computeruse",
+        "cur:concept:agentfirst",
+        "cur:tool:operator",
+        "cur:tool:comet",
+        "cur:tool:atlas",
+        "cur:tool:dia",
+        "cur:tool:deepresearch",
+        "cur:agent:tool",
+        "cur:agent:sandbox",
+        "cur:agent:guardrail"
+      ]
+    },
+    {
+      "id": "pack:hot-models-tools",
+      "title": "Hot Models and Tools",
+      "description": "Recent model names and consumer-facing AI products people actually talk about.",
+      "theme_mix": [
+        "models",
+        "tools"
+      ],
+      "seed": "hotmodels-01",
+      "entry_ids": [
+        "cur:model:fable5",
+        "cur:model:deepseekr1",
+        "cur:model:gemini3",
+        "cur:model:qwen3",
+        "cur:model:lechat",
+        "cur:model:apertus",
+        "cur:tool:notebooklm",
+        "cur:tool:elevenlabs",
+        "cur:tool:suno",
+        "cur:tool:udio",
+        "cur:tool:heygen",
+        "cur:tool:perplexity"
       ]
     }
   ]
