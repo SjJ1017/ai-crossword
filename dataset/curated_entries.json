@@ -1,15 +1,19 @@
 {
   "_meta": {
-    "description": "Hand-curated AI-themed crossword entries. No scraping required. Answers are uppercased, no spaces. Clues must NOT contain the answer or its expansion. Facts as of 2026-01; verify long-lived only. See project_plan.md Phase 0.",
+    "description": "Hand-curated AI-themed crossword entries. No scraping required. Answers are uppercased, no spaces. Clues must NOT contain the answer or its expansion. Facts refreshed through 2026-07; keep recent tools/models source-linked.",
     "themes": [
-      "models",
+      "agents",
+      "ai4s",
       "architectures",
+      "benchmarks",
       "companies",
       "conferences",
-      "benchmarks"
+      "methods",
+      "models",
+      "tools"
     ],
     "clue_rule": "one sentence, educational, must not reveal the answer",
-    "count": 85
+    "count": 193
   },
   "entries": [
     {
@@ -691,6 +695,870 @@
       "display": "COCO",
       "clue": "A common-objects detection and segmentation dataset; also a chocolate drink and a designer.",
       "url": "https://cocodataset.org"
+    },
+    {
+      "id": "cur:method:react",
+      "theme": "methods",
+      "answer": "REACT",
+      "display": "ReAct",
+      "clue": "A prompting pattern that interleaves reasoning traces with actions against tools or environments.",
+      "url": "https://arxiv.org/abs/2210.03629"
+    },
+    {
+      "id": "cur:method:cot",
+      "theme": "methods",
+      "answer": "COT",
+      "display": "CoT",
+      "clue": "A prompting style that asks a model to solve through intermediate reasoning steps.",
+      "url": "https://arxiv.org/abs/2201.11903"
+    },
+    {
+      "id": "cur:method:tot",
+      "theme": "methods",
+      "answer": "TOT",
+      "display": "Tree of Thoughts",
+      "clue": "A search-style reasoning method that branches, evaluates, and backtracks over candidate thoughts.",
+      "url": "https://arxiv.org/abs/2305.10601"
+    },
+    {
+      "id": "cur:method:reflexion",
+      "theme": "methods",
+      "answer": "REFLEXION",
+      "display": "Reflexion",
+      "clue": "A language-agent method that improves later attempts using verbal feedback from earlier failures.",
+      "url": "https://arxiv.org/abs/2303.11366"
+    },
+    {
+      "id": "cur:method:voyager",
+      "theme": "methods",
+      "answer": "VOYAGER",
+      "display": "Voyager",
+      "clue": "An open-ended Minecraft agent that writes and reuses skills while exploring.",
+      "url": "https://arxiv.org/abs/2305.16291"
+    },
+    {
+      "id": "cur:method:toolformer",
+      "theme": "methods",
+      "answer": "TOOLFORMER",
+      "display": "Toolformer",
+      "clue": "A self-supervised approach that teaches a language model when to call external APIs.",
+      "url": "https://arxiv.org/abs/2302.04761"
+    },
+    {
+      "id": "cur:method:selfconsistency",
+      "theme": "methods",
+      "answer": "SELFCONSISTENCY",
+      "display": "Self-consistency",
+      "clue": "A decoding strategy that samples multiple reasoning paths and votes on the final answer.",
+      "url": "https://arxiv.org/abs/2203.11171"
+    },
+    {
+      "id": "cur:method:rlhf",
+      "theme": "methods",
+      "answer": "RLHF",
+      "display": "RLHF",
+      "clue": "A post-training recipe that optimizes model behavior from human preference signals.",
+      "url": "https://en.wikipedia.org/wiki/Reinforcement_learning_from_human_feedback"
+    },
+    {
+      "id": "cur:method:rlaif",
+      "theme": "methods",
+      "answer": "RLAIF",
+      "display": "RLAIF",
+      "clue": "A preference-training variant where model-generated feedback substitutes for human labels.",
+      "url": "https://arxiv.org/abs/2212.08073"
+    },
+    {
+      "id": "cur:method:dpo",
+      "theme": "methods",
+      "answer": "DPO",
+      "display": "DPO",
+      "clue": "A preference-optimization method that skips explicit reward-model training.",
+      "url": "https://arxiv.org/abs/2305.18290"
+    },
+    {
+      "id": "cur:method:lora",
+      "theme": "methods",
+      "answer": "LORA",
+      "display": "LoRA",
+      "clue": "A parameter-efficient fine-tuning method that learns low-rank adapter matrices.",
+      "url": "https://arxiv.org/abs/2106.09685"
+    },
+    {
+      "id": "cur:method:qlora",
+      "theme": "methods",
+      "answer": "QLORA",
+      "display": "QLoRA",
+      "clue": "A memory-saving fine-tuning recipe that combines quantized base weights with low-rank adapters.",
+      "url": "https://arxiv.org/abs/2305.14314"
+    },
+    {
+      "id": "cur:method:peft",
+      "theme": "methods",
+      "answer": "PEFT",
+      "display": "PEFT",
+      "clue": "The umbrella acronym for updating only a small subset of model parameters.",
+      "url": "https://huggingface.co/docs/peft/index"
+    },
+    {
+      "id": "cur:method:grpo",
+      "theme": "methods",
+      "answer": "GRPO",
+      "display": "GRPO",
+      "clue": "A group-relative reinforcement learning objective associated with efficient reasoning-model training.",
+      "url": "https://arxiv.org/abs/2402.03300"
+    },
+    {
+      "id": "cur:method:hyde",
+      "theme": "methods",
+      "answer": "HYDE",
+      "display": "HyDE",
+      "clue": "A retrieval trick that first writes a hypothetical answer document, then searches with its embedding.",
+      "url": "https://arxiv.org/abs/2212.10496"
+    },
+    {
+      "id": "cur:method:graphrag",
+      "theme": "methods",
+      "answer": "GRAPHRAG",
+      "display": "GraphRAG",
+      "clue": "A retrieval approach that organizes source material into graph structure before generation.",
+      "url": "https://www.microsoft.com/en-us/research/project/graphrag/"
+    },
+    {
+      "id": "cur:method:distillation",
+      "theme": "methods",
+      "answer": "DISTILLATION",
+      "display": "Distillation",
+      "clue": "Training a smaller model to imitate a larger or stronger teacher model.",
+      "url": "https://en.wikipedia.org/wiki/Knowledge_distillation"
+    },
+    {
+      "id": "cur:method:quantization",
+      "theme": "methods",
+      "answer": "QUANTIZATION",
+      "display": "Quantization",
+      "clue": "Compressing neural weights or activations into lower-precision numeric formats.",
+      "url": "https://en.wikipedia.org/wiki/Quantization_(signal_processing)"
+    },
+    {
+      "id": "cur:method:fewshot",
+      "theme": "methods",
+      "answer": "FEWSHOT",
+      "display": "Few-shot",
+      "clue": "Prompting or learning from just a handful of examples.",
+      "url": "https://en.wikipedia.org/wiki/Few-shot_learning_(natural_language_processing)"
+    },
+    {
+      "id": "cur:method:zeroshot",
+      "theme": "methods",
+      "answer": "ZEROSHOT",
+      "display": "Zero-shot",
+      "clue": "Solving a task without task-specific examples in the prompt or training set.",
+      "url": "https://en.wikipedia.org/wiki/Zero-shot_learning"
+    },
+    {
+      "id": "cur:agent:agent",
+      "theme": "agents",
+      "answer": "AGENT",
+      "display": "Agent",
+      "clue": "A system that pursues objectives by observing state, choosing actions, and using tools.",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+    },
+    {
+      "id": "cur:agent:agentic",
+      "theme": "agents",
+      "answer": "AGENTIC",
+      "display": "Agentic",
+      "clue": "The adjective for AI systems that do more than chat: they act, plan, and operate workflows.",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+    },
+    {
+      "id": "cur:agent:goal",
+      "theme": "agents",
+      "answer": "GOAL",
+      "display": "Goal",
+      "clue": "The desired end state an autonomous workflow tries to satisfy.",
+      "url": "https://en.wikipedia.org/wiki/Intelligent_agent"
+    },
+    {
+      "id": "cur:agent:plan",
+      "theme": "agents",
+      "answer": "PLAN",
+      "display": "Plan",
+      "clue": "A proposed sequence of steps an assistant uses before acting.",
+      "url": "https://en.wikipedia.org/wiki/Automated_planning_and_scheduling"
+    },
+    {
+      "id": "cur:agent:prompt",
+      "theme": "agents",
+      "answer": "PROMPT",
+      "display": "Prompt",
+      "clue": "The instruction or input text that steers a model response.",
+      "url": "https://en.wikipedia.org/wiki/Prompt_engineering"
+    },
+    {
+      "id": "cur:agent:context",
+      "theme": "agents",
+      "answer": "CONTEXT",
+      "display": "Context",
+      "clue": "The information window a model can see while deciding what to do next.",
+      "url": "https://en.wikipedia.org/wiki/Large_language_model"
+    },
+    {
+      "id": "cur:agent:memory",
+      "theme": "agents",
+      "answer": "MEMORY",
+      "display": "Memory",
+      "clue": "Stored information that lets an assistant carry knowledge across turns or tasks.",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+    },
+    {
+      "id": "cur:agent:tool",
+      "theme": "agents",
+      "answer": "TOOL",
+      "display": "Tool",
+      "clue": "An external function, API, browser, shell, or database an assistant can call.",
+      "url": "https://en.wikipedia.org/wiki/AI_agent"
+    },
+    {
+      "id": "cur:agent:harness",
+      "theme": "agents",
+      "answer": "HARNESS",
+      "display": "Harness",
+      "clue": "The runtime layer around a model that manages tools, state, permissions, traces, and recovery.",
+      "url": "https://arxiv.org/abs/2605.13357"
+    },
+    {
+      "id": "cur:agent:scaffold",
+      "theme": "agents",
+      "answer": "SCAFFOLD",
+      "display": "Scaffold",
+      "clue": "The surrounding control structure that turns raw model calls into a working system.",
+      "url": "https://arxiv.org/abs/2603.05344"
+    },
+    {
+      "id": "cur:agent:workflow",
+      "theme": "agents",
+      "answer": "WORKFLOW",
+      "display": "Workflow",
+      "clue": "A repeatable chain of tasks, tools, checks, and handoffs.",
+      "url": "https://en.wikipedia.org/wiki/Workflow"
+    },
+    {
+      "id": "cur:agent:trace",
+      "theme": "agents",
+      "answer": "TRACE",
+      "display": "Trace",
+      "clue": "A recorded run history used to debug what an autonomous system saw and did.",
+      "url": "https://arxiv.org/abs/2605.27922"
+    },
+    {
+      "id": "cur:agent:sandbox",
+      "theme": "agents",
+      "answer": "SANDBOX",
+      "display": "Sandbox",
+      "clue": "An isolated execution environment for risky code, browsing, or file operations.",
+      "url": "https://en.wikipedia.org/wiki/Sandbox_(computer_security)"
+    },
+    {
+      "id": "cur:agent:guardrail",
+      "theme": "agents",
+      "answer": "GUARDRAIL",
+      "display": "Guardrail",
+      "clue": "A safety boundary that constrains outputs, tool calls, or permissions.",
+      "url": "https://en.wikipedia.org/wiki/AI_safety"
+    },
+    {
+      "id": "cur:agent:verifier",
+      "theme": "agents",
+      "answer": "VERIFIER",
+      "display": "Verifier",
+      "clue": "A checker that judges whether an artifact or action actually satisfies a requirement.",
+      "url": "https://en.wikipedia.org/wiki/Verification_and_validation"
+    },
+    {
+      "id": "cur:agent:planner",
+      "theme": "agents",
+      "answer": "PLANNER",
+      "display": "Planner",
+      "clue": "The component or role responsible for decomposing a task before execution.",
+      "url": "https://en.wikipedia.org/wiki/Automated_planning_and_scheduling"
+    },
+    {
+      "id": "cur:agent:executor",
+      "theme": "agents",
+      "answer": "EXECUTOR",
+      "display": "Executor",
+      "clue": "The component or role that carries out selected actions against the environment.",
+      "url": "https://en.wikipedia.org/wiki/Software_agent"
+    },
+    {
+      "id": "cur:agent:router",
+      "theme": "agents",
+      "answer": "ROUTER",
+      "display": "Router",
+      "clue": "A controller that sends requests to the right model, tool, specialist, or workflow branch.",
+      "url": "https://en.wikipedia.org/wiki/Router_(computing)"
+    },
+    {
+      "id": "cur:tool:codex",
+      "theme": "tools",
+      "answer": "CODEX",
+      "display": "Codex",
+      "clue": "OpenAI software-engineering agent available through web, CLI, IDE, and desktop surfaces.",
+      "url": "https://chatgpt.com/codex/"
+    },
+    {
+      "id": "cur:tool:claudecode",
+      "theme": "tools",
+      "answer": "CLAUDECODE",
+      "display": "Claude Code",
+      "clue": "Anthropic command-line coding assistant that can inspect projects, edit files, and run commands.",
+      "url": "https://www.anthropic.com/claude-code"
+    },
+    {
+      "id": "cur:tool:cowork",
+      "theme": "tools",
+      "answer": "COWORK",
+      "display": "Cowork",
+      "clue": "A graphical autonomous-work assistant associated with Anthropic for less technical users.",
+      "url": "https://en.wikipedia.org/wiki/Anthropic"
+    },
+    {
+      "id": "cur:tool:opencode",
+      "theme": "tools",
+      "answer": "OPENCODE",
+      "display": "opencode",
+      "clue": "A terminal-native coding agent positioned as an open-source alternative in the developer workflow.",
+      "url": "https://opencode.ai/"
+    },
+    {
+      "id": "cur:tool:openclaw",
+      "theme": "tools",
+      "answer": "OPENCLAW",
+      "display": "OpenClaw",
+      "clue": "An open-source autonomous assistant framework known for messaging-driven personal workflows.",
+      "url": "https://openclaw.ai/"
+    },
+    {
+      "id": "cur:tool:cursor",
+      "theme": "tools",
+      "answer": "CURSOR",
+      "display": "Cursor",
+      "clue": "An AI-first code editor popular with developers building by conversation and autocomplete.",
+      "url": "https://www.cursor.com/"
+    },
+    {
+      "id": "cur:tool:windsurf",
+      "theme": "tools",
+      "answer": "WINDSURF",
+      "display": "Windsurf",
+      "clue": "An agentic coding environment formerly associated with Codeium.",
+      "url": "https://windsurf.com/"
+    },
+    {
+      "id": "cur:tool:copilot",
+      "theme": "tools",
+      "answer": "COPILOT",
+      "display": "Copilot",
+      "clue": "GitHub and Microsoft coding assistant integrated into editors and developer platforms.",
+      "url": "https://github.com/features/copilot"
+    },
+    {
+      "id": "cur:tool:devin",
+      "theme": "tools",
+      "answer": "DEVIN",
+      "display": "Devin",
+      "clue": "A software-engineering agent marketed as a virtual teammate for coding tasks.",
+      "url": "https://www.cognition.ai/devin"
+    },
+    {
+      "id": "cur:tool:manus",
+      "theme": "tools",
+      "answer": "MANUS",
+      "display": "Manus",
+      "clue": "A general-purpose autonomous agent product that became a symbol of the agent wave.",
+      "url": "https://manus.im/"
+    },
+    {
+      "id": "cur:tool:operator",
+      "theme": "tools",
+      "answer": "OPERATOR",
+      "display": "Operator",
+      "clue": "OpenAI browser-using assistant for completing online tasks through a web interface.",
+      "url": "https://openai.com/index/introducing-operator/"
+    },
+    {
+      "id": "cur:tool:deepresearch",
+      "theme": "tools",
+      "answer": "DEEPRESEARCH",
+      "display": "Deep Research",
+      "clue": "A research assistant mode that browses, synthesizes, and writes longer reports.",
+      "url": "https://openai.com/index/introducing-deep-research/"
+    },
+    {
+      "id": "cur:tool:perplexity",
+      "theme": "tools",
+      "answer": "PERPLEXITY",
+      "display": "Perplexity",
+      "clue": "An answer engine that combines search, citations, and conversational synthesis.",
+      "url": "https://www.perplexity.ai/"
+    },
+    {
+      "id": "cur:tool:aider",
+      "theme": "tools",
+      "answer": "AIDER",
+      "display": "Aider",
+      "clue": "An open-source pair-programming assistant that edits code through git-aware conversations.",
+      "url": "https://aider.chat/"
+    },
+    {
+      "id": "cur:tool:continue",
+      "theme": "tools",
+      "answer": "CONTINUE",
+      "display": "Continue",
+      "clue": "An open-source IDE assistant for chat, autocomplete, and local model workflows.",
+      "url": "https://www.continue.dev/"
+    },
+    {
+      "id": "cur:tool:langchain",
+      "theme": "tools",
+      "answer": "LANGCHAIN",
+      "display": "LangChain",
+      "clue": "A popular framework for building applications around language models and tools.",
+      "url": "https://www.langchain.com/"
+    },
+    {
+      "id": "cur:tool:llamaindex",
+      "theme": "tools",
+      "answer": "LLAMAINDEX",
+      "display": "LlamaIndex",
+      "clue": "A data framework for connecting private or domain data to language-model applications.",
+      "url": "https://www.llamaindex.ai/"
+    },
+    {
+      "id": "cur:tool:langgraph",
+      "theme": "tools",
+      "answer": "LANGGRAPH",
+      "display": "LangGraph",
+      "clue": "A graph-based framework for long-running, stateful agent workflows.",
+      "url": "https://www.langchain.com/langgraph"
+    },
+    {
+      "id": "cur:tool:autogen",
+      "theme": "tools",
+      "answer": "AUTOGEN",
+      "display": "AutoGen",
+      "clue": "A Microsoft-origin framework for building multi-agent conversations and workflows.",
+      "url": "https://microsoft.github.io/autogen/"
+    },
+    {
+      "id": "cur:tool:crewai",
+      "theme": "tools",
+      "answer": "CREWAI",
+      "display": "CrewAI",
+      "clue": "A framework for organizing role-based multi-agent teams.",
+      "url": "https://www.crewai.com/"
+    },
+    {
+      "id": "cur:tool:dspy",
+      "theme": "tools",
+      "answer": "DSPY",
+      "display": "DSPy",
+      "clue": "A Stanford-origin framework for programming and optimizing language-model pipelines.",
+      "url": "https://dspy.ai/"
+    },
+    {
+      "id": "cur:tool:mcp",
+      "theme": "tools",
+      "answer": "MCP",
+      "display": "MCP",
+      "clue": "An Anthropic-introduced protocol for connecting AI apps to external tools and data sources.",
+      "url": "https://modelcontextprotocol.io/"
+    },
+    {
+      "id": "cur:tool:a2a",
+      "theme": "tools",
+      "answer": "A2A",
+      "display": "A2A",
+      "clue": "A Google-origin protocol for communication between autonomous assistants.",
+      "url": "https://a2a-protocol.org/"
+    },
+    {
+      "id": "cur:tool:agentsmd",
+      "theme": "tools",
+      "answer": "AGENTSMD",
+      "display": "AGENTS.md",
+      "clue": "A repository file convention for giving coding assistants project-specific instructions.",
+      "url": "https://agents.md/"
+    },
+    {
+      "id": "cur:ai4s:ai4s",
+      "theme": "ai4s",
+      "answer": "AI4S",
+      "display": "AI4S",
+      "clue": "The shorthand for using machine learning to accelerate discovery in physics, chemistry, biology, and engineering.",
+      "url": "https://en.wikipedia.org/wiki/Artificial_intelligence_in_science"
+    },
+    {
+      "id": "cur:ai4s:alphafold",
+      "theme": "ai4s",
+      "answer": "ALPHAFOLD",
+      "display": "AlphaFold",
+      "clue": "The protein-structure system that made a major leap in computational biology.",
+      "url": "https://deepmind.google/technologies/alphafold/"
+    },
+    {
+      "id": "cur:ai4s:alphageometry",
+      "theme": "ai4s",
+      "answer": "ALPHAGEOMETRY",
+      "display": "AlphaGeometry",
+      "clue": "A theorem-proving system for olympiad-style geometry problems.",
+      "url": "https://deepmind.google/discover/blog/alphageometry-an-olympiad-level-ai-system-for-geometry/"
+    },
+    {
+      "id": "cur:ai4s:alphatensor",
+      "theme": "ai4s",
+      "answer": "ALPHATENSOR",
+      "display": "AlphaTensor",
+      "clue": "A system that discovered faster algorithms for matrix multiplication.",
+      "url": "https://deepmind.google/discover/blog/discovering-novel-algorithms-with-alphatensor/"
+    },
+    {
+      "id": "cur:ai4s:alphaevolve",
+      "theme": "ai4s",
+      "answer": "ALPHAEVOLVE",
+      "display": "AlphaEvolve",
+      "clue": "A system for evolving algorithms and scientific solutions with language models and automated evaluation.",
+      "url": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+    },
+    {
+      "id": "cur:ai4s:gnome",
+      "theme": "ai4s",
+      "answer": "GNOME",
+      "display": "GNoME",
+      "clue": "A graph-network system used to discover candidate inorganic crystals.",
+      "url": "https://deepmind.google/discover/blog/millions-of-new-materials-discovered-with-deep-learning/"
+    },
+    {
+      "id": "cur:ai4s:graphcast",
+      "theme": "ai4s",
+      "answer": "GRAPHCAST",
+      "display": "GraphCast",
+      "clue": "A graph-neural weather model for medium-range forecasts.",
+      "url": "https://deepmind.google/discover/blog/graphcast-ai-model-for-faster-and-more-accurate-global-weather-forecasting/"
+    },
+    {
+      "id": "cur:ai4s:esmfold",
+      "theme": "ai4s",
+      "answer": "ESMFOLD",
+      "display": "ESMFold",
+      "clue": "A protein-structure predictor built from large protein language models.",
+      "url": "https://www.science.org/doi/10.1126/science.ade2574"
+    },
+    {
+      "id": "cur:ai4s:openfold",
+      "theme": "ai4s",
+      "answer": "OPENFOLD",
+      "display": "OpenFold",
+      "clue": "An open-source reproduction and training framework for protein-structure prediction.",
+      "url": "https://github.com/aqlaboratory/openfold"
+    },
+    {
+      "id": "cur:ai4s:diffdock",
+      "theme": "ai4s",
+      "answer": "DIFFDOCK",
+      "display": "DiffDock",
+      "clue": "A diffusion-based molecular docking method for predicting ligand poses.",
+      "url": "https://arxiv.org/abs/2210.01776"
+    },
+    {
+      "id": "cur:ai4s:rfdiffusion",
+      "theme": "ai4s",
+      "answer": "RFDIFFUSION",
+      "display": "RFdiffusion",
+      "clue": "A generative protein-design method built around denoising structural backbones.",
+      "url": "https://www.nature.com/articles/s41586-023-06415-8"
+    },
+    {
+      "id": "cur:ai4s:boltz",
+      "theme": "ai4s",
+      "answer": "BOLTZ",
+      "display": "Boltz",
+      "clue": "An open biomolecular structure prediction model named after a statistical-physics pioneer.",
+      "url": "https://github.com/jwohlwend/boltz"
+    },
+    {
+      "id": "cur:ai4s:chai",
+      "theme": "ai4s",
+      "answer": "CHAI",
+      "display": "Chai",
+      "clue": "A biomolecular structure prediction system from a startup whose name also means spiced tea.",
+      "url": "https://www.chaidiscovery.com/"
+    },
+    {
+      "id": "cur:ai4s:proteinmpnn",
+      "theme": "ai4s",
+      "answer": "PROTEINMPNN",
+      "display": "ProteinMPNN",
+      "clue": "A neural inverse-folding method for designing amino-acid sequences for target backbones.",
+      "url": "https://www.science.org/doi/10.1126/science.add2187"
+    },
+    {
+      "id": "cur:ai4s:rosettafold",
+      "theme": "ai4s",
+      "answer": "ROSETTAFOLD",
+      "display": "RoseTTAFold",
+      "clue": "A protein-structure prediction system from the Baker lab ecosystem.",
+      "url": "https://robetta.bakerlab.org/"
+    },
+    {
+      "id": "cur:ai4s:alphamissense",
+      "theme": "ai4s",
+      "answer": "ALPHAMISSENSE",
+      "display": "AlphaMissense",
+      "clue": "A system for predicting the likely effects of human missense genetic variants.",
+      "url": "https://deepmind.google/discover/blog/a-catalogue-of-genetic-mutations-to-help-pinpoint-the-cause-of-diseases/"
+    },
+    {
+      "id": "cur:bench:swebench",
+      "theme": "benchmarks",
+      "answer": "SWEBENCH",
+      "display": "SWE-bench",
+      "clue": "A benchmark where agents fix real GitHub issues in software repositories.",
+      "url": "https://www.swebench.com/"
+    },
+    {
+      "id": "cur:bench:arcagi",
+      "theme": "benchmarks",
+      "answer": "ARCAGI",
+      "display": "ARC-AGI",
+      "clue": "A visual abstraction benchmark designed to test fluid reasoning rather than memorized facts.",
+      "url": "https://arcprize.org/"
+    },
+    {
+      "id": "cur:bench:gpqa",
+      "theme": "benchmarks",
+      "answer": "GPQA",
+      "display": "GPQA",
+      "clue": "A graduate-level science question benchmark designed to be hard even for non-experts with search.",
+      "url": "https://arxiv.org/abs/2311.12022"
+    },
+    {
+      "id": "cur:bench:humaneval",
+      "theme": "benchmarks",
+      "answer": "HUMANEVAL",
+      "display": "HumanEval",
+      "clue": "An OpenAI coding benchmark of Python function-writing problems.",
+      "url": "https://github.com/openai/human-eval"
+    },
+    {
+      "id": "cur:bench:webarena",
+      "theme": "benchmarks",
+      "answer": "WEBARENA",
+      "display": "WebArena",
+      "clue": "A web-task benchmark for agents operating in realistic browser environments.",
+      "url": "https://webarena.dev/"
+    },
+    {
+      "id": "cur:bench:osworld",
+      "theme": "benchmarks",
+      "answer": "OSWORLD",
+      "display": "OSWorld",
+      "clue": "A benchmark for computer-control agents operating across desktop applications.",
+      "url": "https://os-world.github.io/"
+    },
+    {
+      "id": "cur:bench:taubench",
+      "theme": "benchmarks",
+      "answer": "TAUBENCH",
+      "display": "Tau-bench",
+      "clue": "A benchmark for tool-using conversational agents in realistic service workflows.",
+      "url": "https://arxiv.org/abs/2406.12045"
+    },
+    {
+      "id": "cur:bench:browsecomp",
+      "theme": "benchmarks",
+      "answer": "BROWSECOMP",
+      "display": "BrowseComp",
+      "clue": "A browsing benchmark for hard-to-find web answers.",
+      "url": "https://openai.com/index/browsecomp/"
+    },
+    {
+      "id": "cur:bench:livebench",
+      "theme": "benchmarks",
+      "answer": "LIVEBENCH",
+      "display": "LiveBench",
+      "clue": "A contamination-resistant model benchmark updated with fresh questions.",
+      "url": "https://livebench.ai/"
+    },
+    {
+      "id": "cur:bench:chatbotarena",
+      "theme": "benchmarks",
+      "answer": "CHATBOTARENA",
+      "display": "Chatbot Arena",
+      "clue": "A crowd-voted leaderboard where users compare model answers head to head.",
+      "url": "https://lmarena.ai/"
+    },
+    {
+      "id": "cur:bench:helm",
+      "theme": "benchmarks",
+      "answer": "HELM",
+      "display": "HELM",
+      "clue": "A Stanford evaluation framework for broad, transparent language-model measurement.",
+      "url": "https://crfm.stanford.edu/helm/"
+    },
+    {
+      "id": "cur:bench:bigbench",
+      "theme": "benchmarks",
+      "answer": "BIGBENCH",
+      "display": "BIG-bench",
+      "clue": "A large collaborative suite of tasks for probing language-model capabilities.",
+      "url": "https://github.com/google/BIG-bench"
+    },
+    {
+      "id": "cur:model:gpt4o",
+      "theme": "models",
+      "answer": "GPT4O",
+      "display": "GPT-4o",
+      "clue": "OpenAI multimodal flagship introduced with fast audio, vision, and text interaction.",
+      "url": "https://openai.com/index/hello-gpt-4o/"
+    },
+    {
+      "id": "cur:model:o1",
+      "theme": "models",
+      "answer": "O1",
+      "display": "o1",
+      "clue": "OpenAI reasoning model family designed to spend more compute on hard problems.",
+      "url": "https://openai.com/index/introducing-openai-o1-preview/"
+    },
+    {
+      "id": "cur:model:o3",
+      "theme": "models",
+      "answer": "O3",
+      "display": "o3",
+      "clue": "OpenAI reasoning-model line that followed the first public o-series releases.",
+      "url": "https://openai.com/index/openai-o3-mini/"
+    },
+    {
+      "id": "cur:model:sonnet",
+      "theme": "models",
+      "answer": "SONNET",
+      "display": "Sonnet",
+      "clue": "The middle tier name in Anthropic model families, also a poetic form.",
+      "url": "https://www.anthropic.com/claude"
+    },
+    {
+      "id": "cur:model:opus",
+      "theme": "models",
+      "answer": "OPUS",
+      "display": "Opus",
+      "clue": "Anthropic high-capability model tier, named like a substantial musical work.",
+      "url": "https://www.anthropic.com/claude"
+    },
+    {
+      "id": "cur:model:haiku",
+      "theme": "models",
+      "answer": "HAIKU",
+      "display": "Haiku",
+      "clue": "Anthropic small-model tier, named after a compact poetic form.",
+      "url": "https://www.anthropic.com/claude"
+    },
+    {
+      "id": "cur:model:veo",
+      "theme": "models",
+      "answer": "VEO",
+      "display": "Veo",
+      "clue": "Google video-generation model family for creating moving scenes from prompts.",
+      "url": "https://deepmind.google/technologies/veo/"
+    },
+    {
+      "id": "cur:model:imagen",
+      "theme": "models",
+      "answer": "IMAGEN",
+      "display": "Imagen",
+      "clue": "Google text-to-image model family with a name that evokes pictures.",
+      "url": "https://deepmind.google/technologies/imagen/"
+    },
+    {
+      "id": "cur:model:ernie",
+      "theme": "models",
+      "answer": "ERNIE",
+      "display": "ERNIE",
+      "clue": "Baidu large-model family sharing a name with a famous Muppet.",
+      "url": "https://en.wikipedia.org/wiki/Ernie_Bot"
+    },
+    {
+      "id": "cur:model:doubao",
+      "theme": "models",
+      "answer": "DOUBAO",
+      "display": "Doubao",
+      "clue": "ByteDance assistant and model brand with a Chinese snack-like name.",
+      "url": "https://www.volcengine.com/product/doubao"
+    },
+    {
+      "id": "cur:model:hunyuan",
+      "theme": "models",
+      "answer": "HUNYUAN",
+      "display": "Hunyuan",
+      "clue": "Tencent foundation-model family used across text, image, video, and 3D products.",
+      "url": "https://hunyuan.tencent.com/"
+    },
+    {
+      "id": "cur:model:glm",
+      "theme": "models",
+      "answer": "GLM",
+      "display": "GLM",
+      "clue": "Zhipu AI model family with a three-letter acronym.",
+      "url": "https://chatglm.cn/"
+    },
+    {
+      "id": "cur:model:yi",
+      "theme": "models",
+      "answer": "YI",
+      "display": "Yi",
+      "clue": "01.AI open model family whose name means one in Chinese.",
+      "url": "https://www.01.ai/"
+    },
+    {
+      "id": "cur:model:minimax",
+      "theme": "models",
+      "answer": "MINIMAX",
+      "display": "MiniMax",
+      "clue": "A Chinese AI company and model brand also named like a decision rule.",
+      "url": "https://www.minimaxi.com/"
+    },
+    {
+      "id": "cur:model:ideogram",
+      "theme": "models",
+      "answer": "IDEOGRAM",
+      "display": "Ideogram",
+      "clue": "An image-generation model and app known for stronger text rendering in pictures.",
+      "url": "https://ideogram.ai/"
+    },
+    {
+      "id": "cur:model:kling",
+      "theme": "models",
+      "answer": "KLING",
+      "display": "Kling",
+      "clue": "A Chinese video-generation model brand from Kuaishou.",
+      "url": "https://klingai.com/"
+    },
+    {
+      "id": "cur:model:runway",
+      "theme": "models",
+      "answer": "RUNWAY",
+      "display": "Runway",
+      "clue": "A creative AI platform and video model maker sharing a fashion-industry word.",
+      "url": "https://runwayml.com/"
+    },
+    {
+      "id": "cur:model:pika",
+      "theme": "models",
+      "answer": "PIKA",
+      "display": "Pika",
+      "clue": "A short-form AI video generation app named like a small mountain mammal.",
+      "url": "https://pika.art/"
     }
   ],
   "packs": [
@@ -787,6 +1655,125 @@
         "cur:model:gemini",
         "cur:arch:diffusion",
         "cur:conf:cvpr"
+      ]
+    },
+    {
+      "id": "pack:agent-stack",
+      "title": "Agent Stack",
+      "description": "Concepts behind tool-using autonomous assistants.",
+      "theme_mix": [
+        "agents",
+        "tools",
+        "methods"
+      ],
+      "seed": "agentstack-01",
+      "entry_ids": [
+        "cur:agent:agent",
+        "cur:agent:goal",
+        "cur:agent:plan",
+        "cur:agent:prompt",
+        "cur:agent:tool",
+        "cur:agent:memory",
+        "cur:agent:context",
+        "cur:agent:harness",
+        "cur:agent:sandbox",
+        "cur:method:react",
+        "cur:tool:mcp",
+        "cur:tool:a2a"
+      ]
+    },
+    {
+      "id": "pack:coding-agents",
+      "title": "Coding Agents",
+      "description": "The developer-tool wave: editors, CLIs, and autonomous coding systems.",
+      "theme_mix": [
+        "tools",
+        "agents"
+      ],
+      "seed": "codingagents-01",
+      "entry_ids": [
+        "cur:tool:codex",
+        "cur:tool:claudecode",
+        "cur:tool:cursor",
+        "cur:tool:windsurf",
+        "cur:tool:copilot",
+        "cur:tool:devin",
+        "cur:tool:manus",
+        "cur:tool:opencode",
+        "cur:tool:openclaw",
+        "cur:tool:aider",
+        "cur:tool:continue",
+        "cur:tool:cowork"
+      ]
+    },
+    {
+      "id": "pack:modern-methods",
+      "title": "Modern Methods",
+      "description": "Prompting, alignment, retrieval, and efficient adaptation tricks.",
+      "theme_mix": [
+        "methods",
+        "architectures"
+      ],
+      "seed": "modernmethods-01",
+      "entry_ids": [
+        "cur:method:react",
+        "cur:method:cot",
+        "cur:method:tot",
+        "cur:method:reflexion",
+        "cur:method:toolformer",
+        "cur:method:selfconsistency",
+        "cur:method:dpo",
+        "cur:method:rlhf",
+        "cur:method:lora",
+        "cur:method:qlora",
+        "cur:method:hyde",
+        "cur:method:graphrag"
+      ]
+    },
+    {
+      "id": "pack:ai-for-science",
+      "title": "AI for Science",
+      "description": "Models and systems used for proteins, materials, weather, and discovery.",
+      "theme_mix": [
+        "ai4s"
+      ],
+      "seed": "ai4s-01",
+      "entry_ids": [
+        "cur:ai4s:ai4s",
+        "cur:ai4s:alphafold",
+        "cur:ai4s:alphageometry",
+        "cur:ai4s:alphatensor",
+        "cur:ai4s:alphaevolve",
+        "cur:ai4s:gnome",
+        "cur:ai4s:graphcast",
+        "cur:ai4s:esmfold",
+        "cur:ai4s:openfold",
+        "cur:ai4s:diffdock",
+        "cur:ai4s:rfdiffusion",
+        "cur:ai4s:boltz"
+      ]
+    },
+    {
+      "id": "pack:hard-benchmarks",
+      "title": "Hard Benchmarks",
+      "description": "Evaluation suites for coding, reasoning, browsing, and agent control.",
+      "theme_mix": [
+        "benchmarks"
+      ],
+      "seed": "hardbench-01",
+      "entry_ids": [
+        "cur:bench:swebench",
+        "cur:bench:arcagi",
+        "cur:bench:gpqa",
+        "cur:bench:humaneval",
+        "cur:bench:webarena",
+        "cur:bench:osworld",
+        "cur:bench:taubench",
+        "cur:bench:browsecomp",
+        "cur:bench:livebench",
+        "cur:bench:chatbotarena",
+        "cur:bench:helm",
+        "cur:bench:bigbench"
       ]
     }
   ]
